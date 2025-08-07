@@ -294,8 +294,8 @@ class _LoginPageState extends State<LoginPage> {
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
             colors: [
-              Colors.blue.shade700,
-              Colors.blue.shade400,
+              Colors.red.shade700,
+              Colors.red.shade400,
             ],
           ),
         ),
